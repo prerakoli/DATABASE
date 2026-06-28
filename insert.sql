@@ -1,0 +1,14 @@
+INSERT INTO subject_areas VALUES (63,'CYBER SECURITY');
+
+INSERT INTO courses
+VALUES (2005,'C++ PROGRAMMING',6,3200,25,NULL);
+
+INSERT INTO instructors
+(instructor_id,instructor_name,salary)
+VALUES (3047,'PRERAK OLI',5800);
+
+INSERT INTO offerings
+VALUES (4012,2005,1,3047,SYSDATE,40);
+
+INSERT INTO attendance
+VALUES (4012,7043,SYSDATE,3,3200);
